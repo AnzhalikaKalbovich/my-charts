@@ -2,7 +2,7 @@ replicaCount: 1
 
 image:
   repository: us-central1-docker.pkg.dev/rock-figure-384119/my-docker-repo/my-app
-  tag: dev-v1
+  tag: dev-v1.5
   pullPolicy: IfNotPresent
 
 service:
